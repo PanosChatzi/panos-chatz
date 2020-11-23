@@ -16,7 +16,7 @@ authors:
 - Antonios Kyparos
 - Nikos D Geladas
 - Michalis G Nikolaidis
-- 'Vassilis Paschalis'
+- Vassilis Paschalis
 tags: []
 categories: []
 date: '2020-01-01'
