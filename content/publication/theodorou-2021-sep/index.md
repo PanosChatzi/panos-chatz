@@ -35,7 +35,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
-publishDate: '2021-09-23T08:45:26.599731Z'
+publishDate: '2021-10-04T09:57:25.688155Z'
 publication_types:
 - '2'
 abstract: ''
