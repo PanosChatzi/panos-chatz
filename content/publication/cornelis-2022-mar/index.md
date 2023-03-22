@@ -8,7 +8,7 @@ subtitle: ''
 summary: ''
 authors:
 - Nils Cornelis
-- admin
+- Panagiotis N. Chatzinikolaou
 - Roselien Buys
 - Camille De Wilde
 - Inge Fourneau
@@ -19,13 +19,13 @@ tags: []
 categories: []
 date: '2022-03-01'
 lastmod: 2022-03-12T12:53:50+02:00
-featured: true
+featured: false
 draft: false
 
 # Author notes
 author_notes:
-- "Equal contribution"
-- "Equal contribution"
+- Equal contribution
+- Equal contribution
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -41,7 +41,7 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
-publishDate: '2022-03-12T10:53:48.921828Z'
+publishDate: '2023-03-22T11:24:33.169856Z'
 publication_types:
 - '2'
 abstract: ''
