@@ -1,0 +1,33 @@
+---
+title: "Scientific Software"
+---
+
+Tools for modelling red blood cell oxygen transport and metabolism. Code and data for individual papers are linked from the [Publications](publications.qmd) page.
+
+## Python packages
+
+### rbc-oxy
+
+Models hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package below. It comes with an interactive Streamlit explorer and documentation.
+
+```{.bash}
+pip install rbc-oxy
+```
+
+[GitHub](https://github.com/PanosChatzi/rbc-oxy) · [Web app](https://rbc-oxygen-metabolism.streamlit.app/) · [Documentation](https://panoschatzi.github.io/rbc-oxy/) · [PyPI](https://pypi.org/project/rbc-oxy/) · [Paper](https://doi.org/10.1111/apha.14081)
+
+### rbc-metab (erythrocyte bioenergetics)
+
+Mechanistic ODE models of human erythrocyte energy and redox metabolism, with pathway visualisation and an interactive Streamlit explorer. In development; the code is not public yet.
+
+## R packages
+
+### rbcOxy (erythrocyte oxygen metabolism)
+
+Functions for hemoglobin oxygen saturation, blood oxygen capacity and capillary transit time, and for plotting oxygen dissociation curves. It accompanies our review *Erythrocyte metabolism*.
+
+```{.r}
+remotes::install_github("PanosChatzi/erythrocyte-oxygen-metabolism")
+```
+
+[GitHub](https://github.com/PanosChatzi/erythrocyte-oxygen-metabolism) · [Paper](https://doi.org/10.1111/apha.14081)

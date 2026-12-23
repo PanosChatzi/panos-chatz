@@ -42,27 +42,6 @@
     "text": "Skills\nR, Python, statistics, data visualization"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Panagiotis N. Chatzinikolaou",
-    "section": "",
-    "text": "I have a PhD in Exercise Physiology from Aristotle University of Thessaloniki and work as a Business Intelligence Analyst at Circana. In my PhD, I investigated the role of erythrocyte glycolytic and redox metabolism in muscle oxygenation and exercise performance, combining experimental and computational approaches. My data analytics and engineering projects are in my portfolio."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Panagiotis N. Chatzinikolaou",
-    "section": "Research interests",
-    "text": "Research interests\n\nQuantitative biology of exercise\nErythrocyte metabolism\nOxygen transport and fatigue\nStatistical programming\n\nI am a Social Media Ambassador of the European Journal of Applied Physiology."
-  },
-  {
-    "objectID": "index.html#featured-papers",
-    "href": "index.html#featured-papers",
-    "title": "Panagiotis N. Chatzinikolaou",
-    "section": "Featured papers",
-    "text": "Featured papers\n\nErythrocyte glycolytic and redox metabolism affects muscle oxygenation and exercise performance. Sports Medicine, 2025.\nErythrocyte metabolism. Acta Physiologica, 2024.\nInter-individual variability in redox and performance responses after antioxidant supplementation. Acta Physiologica, 2023.\n\nAll publications"
-  },
-  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -81,14 +60,14 @@
     "href": "publications.html#section-1",
     "title": "Publications",
     "section": "2025",
-    "text": "2025\n\n\nChatzinikolaou, P. N., Margaritelis, N. V., Paschalis, V., Theodorou, A. A., Moushi, E., Vrabas, I. S., Kyparos, A., Fatouros, I. G., D’Alessandro, A., & Nikolaidis, M. G. (2025). Erythrocyte glycolytic and redox metabolism affects muscle oxygenation and exercise performance: A randomized double-blind crossover study in men. Sports Medicine, 55(12), 3157–3181. https://doi.org/10.1007/s40279-025-02279-2\n\n\nBobotas, V., Chatzinikolaou, P. N., Methenitis, S., Doika, E., Spiliopoulou, P., Malliou, V. J., Mpampoulis, T., Terzis, G., Geladas, N., & Paschalis, V. (2025). The effect of exercise-induced muscle damage on muscle and cerebral oxygenation and performance. International Journal of Sports Medicine, 46(14), 1049–1060. https://doi.org/10.1055/a-2644-4923\n\n\nStachteas, C., Georgogiannis, N., Nastos, G. G., Chatzinikolaou, P. N., Dinas, P. C., Theodorou, A. A., Paschalis, V., Vrabas, I. S., Kyparos, A., Jamurtas, A. Z., Fatouros, I. G., Nikolaidis, M. G., & Margaritelis, N. V. (2025). Optimal timing to assess exercise-induced oxidative stress: A systematic review and meta-analysis. Experimental Physiology. https://doi.org/10.1113/ep092963\n\n\nMichielsen, M., Bekhuis, Y., Claes, J., Decorte, E., De Wilde, C., Gojevic, T., Costalunga, L., Amyay, S., Lazarou, V., Daraki, D., Kounalaki, E., Chatzinikolaou, P., Goetschalckx, K., Hansen, D., Claessen, G., De Craemer, M., & Cornelissen, V. (2025). Exploring the limits of exercise capacity in adults with type II diabetes. PLOS One, 20(9), e0331737. https://doi.org/10.1371/journal.pone.0331737\n\n\nCobley, J. N., Chatzinikolaou, P. N., & Schmidt, C. A. (2025). The nonlinear cysteine redox dynamics in the i-space: A proteoform-centric theory of redox regulation. Redox Biology, 81, 103523. https://doi.org/10.1016/j.redox.2025.103523"
+    "text": "2025\n\n\nChatzinikolaou, P. N., Margaritelis, N. V., Paschalis, V., Theodorou, A. A., Moushi, E., Vrabas, I. S., Kyparos, A., Fatouros, I. G., D’Alessandro, A., & Nikolaidis, M. G. (2025). Erythrocyte glycolytic and redox metabolism affects muscle oxygenation and exercise performance: A randomized double-blind crossover study in men. Sports Medicine, 55(12), 3157–3181. https://doi.org/10.1007/s40279-025-02279-2 Code & data\n\n\nBobotas, V., Chatzinikolaou, P. N., Methenitis, S., Doika, E., Spiliopoulou, P., Malliou, V. J., Mpampoulis, T., Terzis, G., Geladas, N., & Paschalis, V. (2025). The effect of exercise-induced muscle damage on muscle and cerebral oxygenation and performance. International Journal of Sports Medicine, 46(14), 1049–1060. https://doi.org/10.1055/a-2644-4923\n\n\nStachteas, C., Georgogiannis, N., Nastos, G. G., Chatzinikolaou, P. N., Dinas, P. C., Theodorou, A. A., Paschalis, V., Vrabas, I. S., Kyparos, A., Jamurtas, A. Z., Fatouros, I. G., Nikolaidis, M. G., & Margaritelis, N. V. (2025). Optimal timing to assess exercise-induced oxidative stress: A systematic review and meta-analysis. Experimental Physiology. https://doi.org/10.1113/ep092963\n\n\nMichielsen, M., Bekhuis, Y., Claes, J., Decorte, E., De Wilde, C., Gojevic, T., Costalunga, L., Amyay, S., Lazarou, V., Daraki, D., Kounalaki, E., Chatzinikolaou, P., Goetschalckx, K., Hansen, D., Claessen, G., De Craemer, M., & Cornelissen, V. (2025). Exploring the limits of exercise capacity in adults with type II diabetes. PLOS One, 20(9), e0331737. https://doi.org/10.1371/journal.pone.0331737\n\n\nCobley, J. N., Chatzinikolaou, P. N., & Schmidt, C. A. (2025). The nonlinear cysteine redox dynamics in the i-space: A proteoform-centric theory of redox regulation. Redox Biology, 81, 103523. https://doi.org/10.1016/j.redox.2025.103523"
   },
   {
     "objectID": "publications.html#section-2",
     "href": "publications.html#section-2",
     "title": "Publications",
     "section": "2024",
-    "text": "2024\n\n\nCobley, J. N., Chatzinikolaou, P. N., & Schmidt, C. (2024). Computational analysis of human cysteine redox proteoforms reveals novel insights. bioRxiv (preprint). https://doi.org/10.1101/2024.09.18.613618\n\n\nCobley, J. N., Margaritelis, N. V., Chatzinikolaou, P. N., Nikolaidis, M. G., & Davison, G. W. (2024). Ten “cheat codes” for measuring oxidative stress in humans. Antioxidants, 13(7), 877. https://doi.org/10.3390/antiox13070877\n\n\nChatzinikolaou, P. N., Margaritelis, N. V., Paschalis, V., Theodorou, A. A., Vrabas, I. S., Kyparos, A., D’Alessandro, A., & Nikolaidis, M. G. (2024). Erythrocyte metabolism. Acta Physiologica, 240(3), e14081. https://doi.org/10.1111/apha.14081"
+    "text": "2024\n\n\nCobley, J. N., Chatzinikolaou, P. N., & Schmidt, C. (2024). Computational analysis of human cysteine redox proteoforms reveals novel insights. bioRxiv (preprint). https://doi.org/10.1101/2024.09.18.613618\n\n\nCobley, J. N., Margaritelis, N. V., Chatzinikolaou, P. N., Nikolaidis, M. G., & Davison, G. W. (2024). Ten “cheat codes” for measuring oxidative stress in humans. Antioxidants, 13(7), 877. https://doi.org/10.3390/antiox13070877\n\n\nChatzinikolaou, P. N., Margaritelis, N. V., Paschalis, V., Theodorou, A. A., Vrabas, I. S., Kyparos, A., D’Alessandro, A., & Nikolaidis, M. G. (2024). Erythrocyte metabolism. Acta Physiologica, 240(3), e14081. https://doi.org/10.1111/apha.14081 Code & data"
   },
   {
     "objectID": "publications.html#section-3",
@@ -110,5 +89,47 @@
     "title": "Publications",
     "section": "2021",
     "text": "2021\n\n\nTheodorou, A. A., Zinelis, P. T., Malliou, V. J., Chatzinikolaou, P. N., Margaritelis, N. V., Mandalidis, D., Geladas, N. D., & Paschalis, V. (2021). Acute L-citrulline supplementation increases nitric oxide bioavailability but not inspiratory muscle oxygenation and respiratory performance. Nutrients, 13(10), 3311. https://doi.org/10.3390/nu13103311\n\n\nPerentis, P. A., Cherouveim, E. D., Malliou, V. J., Margaritelis, N. V., Chatzinikolaou, P. N., Koulouvaris, P., Tsolakis, C., Nikolaidis, M. G., Geladas, N. D., & Paschalis, V. (2021). The effects of high-intensity interval exercise on skeletal muscle and cerebral oxygenation during cycling and isokinetic concentric and eccentric exercise. Journal of Functional Morphology and Kinesiology, 6(3), 62. https://doi.org/10.3390/jfmk6030062\n\n\nCornelis, N., Chatzinikolaou, P., Buys, R., Fourneau, I., Claes, J., & Cornelissen, V. (2021). The use of near infrared spectroscopy to evaluate the effect of exercise on peripheral muscle oxygenation in patients with lower extremity artery disease: A systematic review. European Journal of Vascular and Endovascular Surgery, 61(5), 837–847. https://doi.org/10.1016/j.ejvs.2021.02.008\n\n\nMargaritelis, N. V., Chatzinikolaou, P. N., Bousiou, F. V., Malliou, V. J., Papadopoulou, S. K., Potsaki, P., Theodorou, A. A., Kyparos, A., Geladas, N. D., Nikolaidis, M. G., & Paschalis, V. (2021). Dietary cysteine intake is associated with blood glutathione levels and isometric strength. International Journal of Sports Medicine, 42(5), 441–447. https://doi.org/10.1055/a-1255-2863\n\n\nMargaritelis, N. V., Theodorou, A. A., Chatzinikolaou, P. N., Kyparos, A., Nikolaidis, M. G., & Paschalis, V. (2021). Eccentric exercise per se does not affect muscle damage biomarkers: Early and late phase adaptations. European Journal of Applied Physiology, 121(2), 549–559. https://doi.org/10.1007/s00421-020-04528-w"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Panagiotis N. Chatzinikolaou",
+    "section": "",
+    "text": "I have a PhD in Exercise Physiology from Aristotle University of Thessaloniki and work as a Business Intelligence Analyst at Circana. In my PhD, I investigated the role of erythrocyte glycolytic and redox metabolism in muscle oxygenation and exercise performance, combining experimental and computational approaches. My data analytics and engineering projects are in my portfolio."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Panagiotis N. Chatzinikolaou",
+    "section": "Research interests",
+    "text": "Research interests\n\nComputational exercise physiology\nQuantitative biology\nOxygen transport and fatigue\nInter-individual variability to exercise and nutrition\nScience communication"
+  },
+  {
+    "objectID": "index.html#featured-papers",
+    "href": "index.html#featured-papers",
+    "title": "Panagiotis N. Chatzinikolaou",
+    "section": "Featured papers",
+    "text": "Featured papers\n\nErythrocyte glycolytic and redox metabolism affects muscle oxygenation and exercise performance. Sports Medicine, 2025.\nErythrocyte metabolism. Acta Physiologica, 2024.\nInter-individual variability in redox and performance responses after antioxidant supplementation. Acta Physiologica, 2023.\n\nAll publications"
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Scientific Software",
+    "section": "",
+    "text": "Tools for modelling red blood cell oxygen transport and metabolism. Code and data for individual papers are linked from the Publications page."
+  },
+  {
+    "objectID": "software.html#python-packages",
+    "href": "software.html#python-packages",
+    "title": "Scientific Software",
+    "section": "Python packages",
+    "text": "Python packages\n\nrbc-oxy\nModels hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package below. It comes with an interactive Streamlit explorer and documentation.\npip install rbc-oxy\nGitHub · Web app · Documentation · PyPI · Paper\n\n\nrbc-metab (erythrocyte bioenergetics)\nMechanistic ODE models of human erythrocyte energy and redox metabolism, with pathway visualisation and an interactive Streamlit explorer. In development; the code is not public yet."
+  },
+  {
+    "objectID": "software.html#r-packages",
+    "href": "software.html#r-packages",
+    "title": "Scientific Software",
+    "section": "R packages",
+    "text": "R packages\n\nrbcOxy (erythrocyte oxygen metabolism)\nFunctions for hemoglobin oxygen saturation, blood oxygen capacity and capillary transit time, and for plotting oxygen dissociation curves. It accompanies our review Erythrocyte metabolism.\nremotes::install_github(\"PanosChatzi/erythrocyte-oxygen-metabolism\")\nGitHub · Paper"
   }
 ]

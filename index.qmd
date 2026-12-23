@@ -34,12 +34,11 @@ I have a PhD in Exercise Physiology from Aristotle University of Thessaloniki an
 
 ## Research interests
 
-- Quantitative biology of exercise
-- Erythrocyte metabolism
+- Computational exercise physiology
+- Quantitative biology
 - Oxygen transport and fatigue
-- Statistical programming
-
-I am a Social Media Ambassador of the [European Journal of Applied Physiology](https://www.springer.com/journal/421/editors).
+- Inter-individual variability to exercise and nutrition
+- Science communication
 
 ## Featured papers
 

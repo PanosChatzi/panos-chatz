@@ -8,5 +8,8 @@ Built with [Quarto](https://quarto.org). Quarto ships with Positron and RStudio.
 2. Run `quarto render`.
 3. Commit and push, including the `_site` folder.
 
+## Code and data buttons
+Add a row to `links.csv`: the paper's DOI, the button label and the address.
+
 ## Preview while editing
 `quarto preview`

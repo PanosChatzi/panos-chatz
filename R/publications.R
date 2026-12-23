@@ -1,6 +1,8 @@
 # Prints the references in a .bib file grouped under year headings, newest first.
 # Formatting is done by pandoc, which ships with Quarto, so no extra R packages are needed.
-render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl") {
+render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl", links_file = "links.csv") {
+  links <- read.csv(links_file, encoding = "UTF-8", stringsAsFactors = FALSE)
+  placed <- logical(nrow(links))
   lines <- readLines(bib_file, encoding = "UTF-8", warn = FALSE)
   starts <- cumsum(grepl("^[ \t]*@", lines))
   entries <- vapply(split(lines[starts > 0], starts[starts > 0]), paste, character(1), collapse = "\n")
@@ -23,8 +25,17 @@ render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl")
     if (!is.null(attr(html, "status"))) stop("pandoc could not read the entries for ", y)
     html <- paste(html, collapse = "\n")
     if (!is.null(highlight)) html <- gsub(highlight, "<strong>\\1</strong>", html)
+    # Add a button after the DOI of each paper listed in links.csv.
+    for (i in seq_len(nrow(links))) {
+      doi_end <- paste0(">https://doi.org/", links$doi[i], "</a>")
+      if (!grepl(doi_end, html, fixed = TRUE)) next
+      button <- sprintf(' <a class="paper-link" href="%s">%s</a>', links$url[i], gsub("&", "&amp;", links$label[i]))
+      html <- sub(doi_end, paste0(doi_end, button), html, fixed = TRUE)
+      placed[i] <- TRUE
+    }
     # Entry ids repeat between years, so drop the wrapper id pandoc adds.
     html <- sub('id="refs" ', "", html, fixed = TRUE)
     cat("\n## ", y, "\n\n```{=html}\n", html, "\n```\n", sep = "")
   }
+  if (!all(placed)) stop("links.csv has DOIs that match no paper: ", paste(links$doi[!placed], collapse = ", "))
 }
