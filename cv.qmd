@@ -1,0 +1,29 @@
+---
+title: "CV"
+---
+
+## Experience
+
+**Business Intelligence Analyst**, Centre of Reporting Excellence, Circana, 03/2025 – present
+
+## Education
+
+- **PhD in Exercise Physiology**, Aristotle University of Thessaloniki, 09/2020 – 07/2024
+- **MSc in Human Performance and Health**, Aristotle University of Thessaloniki, 09/2017 – 10/2019
+- **BSc in Sport Science**, National and Kapodistrian University of Athens, 09/2010 – 12/2017
+
+## Research visits
+
+- **European University Cyprus**, Nicosia, 05/2022 – 08/2022. Exercise performance assessments using isokinetic dynamometry and near-infrared spectroscopy.
+- **Loughborough University**, Loughborough, 03/2022 – 04/2022. Greek-British Cooperation on Short-Term Scholarships.
+- **KU Leuven**, Leuven, 01/2020 – 07/2020. Cardiopulmonary exercise testing in patients with cardiovascular diseases, and analysis of muscle oxygenation data.
+- **Humboldt University of Berlin**, Berlin, 09/2019 – 12/2019. Ultrasound imaging during isokinetic dynamometry and treadmill tests, and gait kinematic analysis.
+
+## Awards
+
+- Excellence fellowship for PhD studies, Aristotle University of Thessaloniki, 2022
+- Excellence award for academic performance, Aristotle University of Thessaloniki, 2019
+
+## Skills
+
+R, Python, statistics, data visualization

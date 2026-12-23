@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" page-range-format="expanded">
+  <info>
+    <title>Personal publication list (all authors shown)</title>
+    <id>https://panos-chatz.netlify.app/publications.csl</id>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+  </info>
+  <citation>
+    <layout><text variable="title"/></layout>
+  </citation>
+  <bibliography>
+    <sort><key variable="issued" sort="descending"/></sort>
+    <layout>
+      <names variable="author" suffix=" ">
+        <name name-as-sort-order="all" sort-separator=", " initialize-with=". " delimiter=", " and="symbol"/>
+      </names>
+      <date variable="issued" prefix="(" suffix="). "><date-part name="year"/></date>
+      <text variable="title" suffix=". "/>
+      <group delimiter=", " suffix=". ">
+        <text variable="container-title" font-style="italic"/>
+        <group>
+          <text variable="volume" font-style="italic"/>
+          <text variable="issue" prefix="(" suffix=")"/>
+        </group>
+        <text variable="page"/>
+      </group>
+      <choose><if type="chapter"><text variable="publisher" suffix=". "/></if></choose>
+      <text variable="DOI" prefix="https://doi.org/"/>
+    </layout>
+  </bibliography>
+</style>

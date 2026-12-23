@@ -1,0 +1,10 @@
+---
+title: "Publications"
+---
+
+```{r}
+#| echo: false
+#| output: asis
+source("R/publications.R")
+render_by_year("publications.bib", highlight = "(Chatzinikolaou, P\\.(?: N\\.)?)")
+```

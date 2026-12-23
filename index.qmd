@@ -1,0 +1,50 @@
+---
+title: "Panagiotis N. Chatzinikolaou"
+subtitle: "PhD in Exercise Physiology"
+image: profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: mortarboard
+      text: Scholar
+      href: https://scholar.google.com/citations?user=N7g7KxcAAAAJ&hl=en
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-8136-1638
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Panagiotis_Chatzinikolaou4
+    - icon: journal-check
+      text: Web of Science
+      href: https://www.webofscience.com/wos/author/record/ABD-9285-2021
+    - icon: github
+      text: GitHub
+      href: https://github.com/PanosChatzi
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/panos-chatzinikolaou/
+    - icon: twitter-x
+      text: X
+      href: https://twitter.com/PanosChatz1
+---
+
+I have a PhD in Exercise Physiology from Aristotle University of Thessaloniki and work as a Business Intelligence Analyst at Circana. In my PhD, I investigated the role of erythrocyte glycolytic and redox metabolism in muscle oxygenation and exercise performance, combining experimental and computational approaches. My data analytics and engineering projects are in my [portfolio](https://panoschatzi.github.io/Portfolio/).
+
+## Research interests
+
+- Quantitative biology of exercise
+- Erythrocyte metabolism
+- Oxygen transport and fatigue
+- Statistical programming
+
+I am a Social Media Ambassador of the [European Journal of Applied Physiology](https://www.springer.com/journal/421/editors).
+
+## Featured papers
+
+- [Erythrocyte glycolytic and redox metabolism affects muscle oxygenation and exercise performance](https://doi.org/10.1007/s40279-025-02279-2). *Sports Medicine*, 2025.
+- [Erythrocyte metabolism](https://doi.org/10.1111/apha.14081). *Acta Physiologica*, 2024.
+- [Inter-individual variability in redox and performance responses after antioxidant supplementation](https://doi.org/10.1111/apha.14017). *Acta Physiologica*, 2023.
+
+[All publications](publications.qmd)

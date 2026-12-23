@@ -1,0 +1,30 @@
+# Prints the references in a .bib file grouped under year headings, newest first.
+# Formatting is done by pandoc, which ships with Quarto, so no extra R packages are needed.
+render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl") {
+  lines <- readLines(bib_file, encoding = "UTF-8", warn = FALSE)
+  starts <- cumsum(grepl("^[ \t]*@", lines))
+  entries <- vapply(split(lines[starts > 0], starts[starts > 0]), paste, character(1), collapse = "\n")
+
+  year <- sub("(?is).*?\\byear\\s*=\\s*[{\"]?(\\d{4}).*", "\\1", entries, perl = TRUE)
+  year[!grepl("^\\d{4}$", year)] <- "Undated"
+
+  pandoc <- Sys.getenv("RSTUDIO_PANDOC")
+  pandoc <- if (nzchar(pandoc)) file.path(pandoc, "pandoc") else "pandoc"
+
+  for (y in sort(unique(year), decreasing = TRUE)) {
+    subset_bib <- tempfile(fileext = ".bib")
+    writeLines(enc2utf8(entries[year == y]), subset_bib, useBytes = TRUE)
+    source_md <- tempfile(fileext = ".md")
+    writeLines(c("---", paste0("bibliography: '", gsub("\\\\", "/", subset_bib), "'"),
+                 paste0("csl: '", gsub("\\\\", "/", normalizePath(csl)), "'"),
+                 "nocite: '@*'", "link-citations: false", "---"), source_md)
+    html <- system2(pandoc, c(shQuote(source_md), "--citeproc", "--to=html", "--wrap=none"), stdout = TRUE)
+    Encoding(html) <- "UTF-8"
+    if (!is.null(attr(html, "status"))) stop("pandoc could not read the entries for ", y)
+    html <- paste(html, collapse = "\n")
+    if (!is.null(highlight)) html <- gsub(highlight, "<strong>\\1</strong>", html)
+    # Entry ids repeat between years, so drop the wrapper id pandoc adds.
+    html <- sub('id="refs" ', "", html, fixed = TRUE)
+    cat("\n## ", y, "\n\n```{=html}\n", html, "\n```\n", sep = "")
+  }
+}

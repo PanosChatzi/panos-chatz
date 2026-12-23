@@ -1,21 +1,15 @@
+# The site is rendered locally with `quarto render`; Netlify only serves the result.
 [build]
-  command = "hugo --gc --minify -b $URL"
-  publish = "public"
+  publish = "_site"
+  command = "echo 'Site is already built'"
 
-[build.environment]
-  HUGO_VERSION = "0.119.0"
-  HUGO_ENABLEGITINFO = "true"
+# Addresses from the previous version of the site
+[[redirects]]
+  from = "/publication/*"
+  to = "/publications.html"
+  status = 301
 
-[context.production.environment]
-  HUGO_ENV = "production"
-
-[context.deploy-preview]
-  command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
-
-[context.branch-deploy]
-  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
-
-[[plugins]]
-  package = "netlify-plugin-hugo-cache-resources"
-  [plugins.inputs]
-    debug = true
+[[redirects]]
+  from = "/uploads/resume.pdf"
+  to = "/cv.html"
+  status = 302
