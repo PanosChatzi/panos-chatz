@@ -1,8 +1,8 @@
 /* Publication list: hanging indent and some space between entries */
 .csl-entry { margin-bottom: 0.9em; padding-left: 1.5em; text-indent: -1.5em; overflow-wrap: anywhere; }
 
-/* Phones: keep the profile links in wrapped rows instead of one tall stack */
-@media (max-width: 767px) {
+/* Phones and narrow windows: keep the profile links in wrapped rows instead of one tall stack */
+@media (max-width: 991px) {
   div.quarto-about-trestles .about-entity { padding-top: 1rem; }
   div.quarto-about-trestles .about-entity .about-links { flex-direction: row !important; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
   div.quarto-about-trestles .about-entity .about-links a.about-link { width: auto !important; margin: 0 !important; }
