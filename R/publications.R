@@ -1,6 +1,6 @@
 # Prints the references in a .bib file grouped under year headings, newest first.
 # Formatting is done by pandoc, which ships with Quarto, so no extra R packages are needed.
-render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl", links_file = "links.csv") {
+render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl", links_file = "links.csv", topics_file = "topics.csv") {
   links <- read.csv(links_file, encoding = "UTF-8", stringsAsFactors = FALSE)
   placed <- logical(nrow(links))
   lines <- readLines(bib_file, encoding = "UTF-8", warn = FALSE)
@@ -9,6 +9,17 @@ render_by_year <- function(bib_file, highlight = NULL, csl = "publications.csl",
 
   year <- sub("(?is).*?\\byear\\s*=\\s*[{\"]?(\\d{4}).*", "\\1", entries, perl = TRUE)
   year[!grepl("^\\d{4}$", year)] <- "Undated"
+
+  # Topics for the filter buttons (used by filters.html).
+  topics <- read.csv(topics_file, encoding = "UTF-8", stringsAsFactors = FALSE)
+  found <- vapply(topics$doi, function(d) any(grepl(d, entries, fixed = TRUE)), logical(1))
+  if (!all(found)) stop("topics.csv has DOIs that match no paper: ", paste(topics$doi[!found], collapse = ", "))
+  untagged <- sum(!vapply(entries, function(e) any(vapply(topics$doi, grepl, logical(1), x = e, fixed = TRUE)), logical(1)))
+  if (untagged > 0) cat(untagged, "paper(s) have no topic in topics.csv\n", file = stderr())
+  json <- paste0("{", paste(sprintf('"%s":"%s"', topics$doi, topics$topic), collapse = ","), "}")
+  cat('\n```{=html}\n<div class="pub-filters" role="group" aria-label="Filter publications" hidden></div>\n',
+      '<p class="pub-count" aria-live="polite"></p>\n',
+      '<script type="application/json" id="pub-topics">', json, '</script>\n```\n', sep = "")
 
   pandoc <- Sys.getenv("RSTUDIO_PANDOC")
   pandoc <- if (nzchar(pandoc)) file.path(pandoc, "pandoc") else "pandoc"

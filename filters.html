@@ -1,0 +1,43 @@
+<script>
+// Filter buttons for the publication list. Without JavaScript the full list stays visible.
+document.addEventListener("DOMContentLoaded", () => {
+  const bar = document.querySelector(".pub-filters");
+  const data = document.getElementById("pub-topics");
+  if (!bar || !data) return;
+  const topics = JSON.parse(data.textContent);
+  const status = document.querySelector(".pub-count");
+  const papers = [...document.querySelectorAll(".csl-entry")].map(el => {
+    const doi = el.querySelector('a[href^="https://doi.org/"]');
+    return {
+      el,
+      topic: doi && topics[doi.getAttribute("href").replace("https://doi.org/", "")],
+      first: el.textContent.trim().startsWith("Chatzinikolaou, P"),
+      code: !!el.querySelector(".paper-link")
+    };
+  });
+  const filters = [
+    ["All", () => true],
+    ["First author", p => p.first],
+    ...[...new Set(Object.values(topics))].map(t => [t, p => p.topic === t]),
+    ["With open code", p => p.code]
+  ];
+  const buttons = filters.map(([name, test]) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = `${name} (${papers.filter(test).length})`;
+    button.addEventListener("click", () => show(button, test));
+    bar.append(button);
+    return button;
+  });
+  function show(active, test) {
+    buttons.forEach(b => b.setAttribute("aria-pressed", b === active));
+    papers.forEach(p => { p.el.hidden = !test(p); });
+    document.querySelectorAll("section.level2").forEach(s => {
+      s.hidden = !s.querySelector(".csl-entry:not([hidden])");
+    });
+    status.textContent = `Showing ${papers.filter(test).length} of ${papers.length}`;
+  }
+  bar.hidden = false;
+  show(buttons[0], filters[0][1]);
+});
+</script>

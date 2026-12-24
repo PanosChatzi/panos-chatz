@@ -1,0 +1,16 @@
+/*-- scss:defaults --*/
+$primary: #a50f27;
+$body-bg: #1d1216;
+$body-color: #f5eaec;
+$body-secondary-color: #cbb6bb;
+$link-color: #e8899a;
+$link-hover-color: #f3d5db;
+$border-color: #5c1424;
+$navbar-bg: #3b0a16;
+$navbar-fg: #f3d5db;
+$navbar-hl: #e8899a;
+$footer-bg: #3b0a16;
+$footer-fg: #f3d5db;
+
+/*-- scss:rules --*/
+a:focus-visible, button:focus-visible { outline: 3px solid #e8899a; outline-offset: 2px; }
