@@ -157,7 +157,21 @@
     "objectID": "software.html#rbc-oxy",
     "href": "software.html#rbc-oxy",
     "title": "Scientific Software",
-    "section": "rbc-oxy: model oxygen transport in Python",
-    "text": "rbc-oxy: model oxygen transport in Python\nModels hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package rbcOxy. It comes with an interactive Streamlit explorer and documentation.\npip install rbc-oxy\n\nTry the web app GitHub Documentation PyPI Paper"
+    "section": "rbc-oxy",
+    "text": "rbc-oxy\nModel oxygen transport in Python\nModels hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package rbcOxy. It comes with an interactive Streamlit explorer and documentation.\npip install rbc-oxy\n\nTry the web app GitHub Documentation PyPI Paper"
+  },
+  {
+    "objectID": "software.html#rbcoxy",
+    "href": "software.html#rbcoxy",
+    "title": "Scientific Software",
+    "section": "rbcOxy",
+    "text": "rbcOxy\nOxygen dissociation curves in R\nHemoglobin oxygen saturation, blood oxygen capacity, capillary transit time and plots of oxygen dissociation curves. It accompanies our review Erythrocyte metabolism.\nremotes::install_github(\"PanosChatzi/erythrocyte-oxygen-metabolism\")\n\nTry the web app GitHub Paper"
+  },
+  {
+    "objectID": "software.html#rbc-metab",
+    "href": "software.html#rbc-metab",
+    "title": "Scientific Software",
+    "section": "rbc-metab",
+    "text": "rbc-metab\nErythrocyte energy and redox metabolism\nMechanistic ODE models of human erythrocyte metabolism, with pathway visualisation and an interactive Streamlit explorer.\nThe code is not public yet."
   }
 ]

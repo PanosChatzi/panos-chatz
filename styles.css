@@ -25,22 +25,27 @@
 .cv-date { color: var(--bs-link-color); font-variant-numeric: tabular-nums; }
 @media (max-width: 575px) { .cv-entry { grid-template-columns: 1fr; } }
 
-/* Software page: dark band with the main package and the other two beside it */
-.software-band { background: #3b0a16; color: #f3d5db; margin-top: 1.5rem; }
-.software-band .band-inner { max-width: 68rem; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 3rem; }
-.software-band h2, .software-band h3 { color: #fff; border: 0; margin-top: 0; }
-.software-band h2 { font-size: 1.8rem; }
-.software-band h3 { font-size: 1.2rem; }
-.software-band .band-side section + section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #6d0918; }
+/* Software page: dark band with one card per package */
+.software-band { background: #2b0710; color: #f3d5db; margin-top: 1.5rem; }
+.software-band .band-inner { max-width: 82rem; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.pkg-card { display: flex; flex-direction: column; background: #46101e; border: 1px solid #7d2438; border-top: 5px solid #e8899a; border-radius: 8px; padding: 1.25rem; }
+.pkg-card.soon { background: transparent; border: 2px dashed #7d2438; }
+.pkg-card > section { flex: 1; display: flex; flex-direction: column; }
+.pkg-card p:has(> .pkg-tag) { margin: 0 0 0.75rem; }
+.pkg-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.15em 0.75em; border: 1px solid #e8899a; border-radius: 999px; }
+.software-band .pkg-card h2 { color: #fff; border: 0; margin: 0 0 0.25rem; padding: 0; font-size: 1.9rem; }
+.pkg-card strong { color: #fff; font-size: 1.05rem; }
 .software-band a { color: #ffe3e8; }
 .software-band a:hover { color: #fff; }
-.software-band div.sourceCode { background: #5c1424; border: 0; border-radius: 4px; }
+.software-band div.sourceCode { background: #1d040a; border: 0; border-radius: 4px; }
 .software-band pre, .software-band pre code, .software-band pre code span { background: transparent; color: #f3d5db; white-space: pre-wrap; overflow-wrap: anywhere; }
 .software-band .code-copy-button { filter: brightness(0) invert(1); }
-.band-links p { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.band-links, .pkg-note { margin-top: auto; }
+.band-links p { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; }
 .band-links a { padding: 0.35em 0.9em; border: 2px solid #f3d5db; border-radius: 4px; text-decoration: none; }
-.band-links a.band-primary { background: #a50f27; border-color: #a50f27; color: #fff; }
-@media (max-width: 767px) { .software-band .band-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
+.band-links a.band-primary { background: #c8102e; border-color: #c8102e; color: #fff; flex: 1 0 100%; text-align: center; font-weight: 600; }
+.pkg-note { display: block; font-style: italic; }
+@media (max-width: 991px) { .software-band .band-inner { grid-template-columns: minmax(0, 1fr); max-width: 40rem; } }
 
 /* Research story page */
 .lead { font-size: 1.35rem; font-weight: 600; }

@@ -7,8 +7,12 @@ Tools for modelling erythrocyte oxygen transport and metabolism. Code and data f
 ::::::: {.software-band .column-screen}
 :::::: {.band-inner}
 
-::::: {.band-main}
-## rbc-oxy: model oxygen transport in Python {#rbc-oxy}
+::::: {.pkg-card}
+[Python package]{.pkg-tag}
+
+## rbc-oxy {#rbc-oxy}
+
+**Model oxygen transport in Python**
 
 Models hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package rbcOxy. It comes with an interactive Streamlit explorer and documentation.
 
@@ -21,20 +25,34 @@ pip install rbc-oxy
 :::
 :::::
 
-::::: {.band-side}
-### rbcOxy {#rbcoxy}
+::::: {.pkg-card}
+[R package]{.pkg-tag}
 
-R package for hemoglobin oxygen saturation, blood oxygen capacity and capillary transit time, and for plotting oxygen dissociation curves. It accompanies our review *Erythrocyte metabolism*.
+## rbcOxy {#rbcoxy}
+
+**Oxygen dissociation curves in R**
+
+Hemoglobin oxygen saturation, blood oxygen capacity, capillary transit time and plots of oxygen dissociation curves. It accompanies our review *Erythrocyte metabolism*.
 
 ```{.r}
 remotes::install_github("PanosChatzi/erythrocyte-oxygen-metabolism")
 ```
 
-[GitHub](https://github.com/PanosChatzi/erythrocyte-oxygen-metabolism) · [Paper](https://doi.org/10.1111/apha.14081)
+::: {.band-links}
+[Try the web app](https://panoschatz.shinyapps.io/Oxyhemoglobin_dissociation_curve/){.band-primary} [GitHub](https://github.com/PanosChatzi/erythrocyte-oxygen-metabolism) [Paper](https://doi.org/10.1111/apha.14081)
+:::
+:::::
 
-### rbc-metab {#rbc-metab}
+::::: {.pkg-card .soon}
+[Python · in development]{.pkg-tag}
 
-Mechanistic ODE models of human erythrocyte energy and redox metabolism, with pathway visualisation and an interactive Streamlit explorer. In development; the code is not public yet.
+## rbc-metab {#rbc-metab}
+
+**Erythrocyte energy and redox metabolism**
+
+Mechanistic ODE models of human erythrocyte metabolism, with pathway visualisation and an interactive Streamlit explorer.
+
+[The code is not public yet.]{.pkg-note}
 :::::
 
 ::::::
