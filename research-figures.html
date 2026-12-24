@@ -1,0 +1,109 @@
+<script>
+// The visuals on the research page. Without JavaScript the text, the design and the still maps remain.
+// (Do not name this file research.html: that is what research.qmd renders to.)
+document.addEventListener("DOMContentLoaded", () => {
+  const press = (buttons, active) => buttons.forEach(b => b.setAttribute("aria-pressed", b === active));
+  const add = (parent, tag, attrs, text) => {
+    const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
+    if (text !== undefined) el.textContent = text;
+    return parent.appendChild(el);
+  };
+
+  // 1. Metabolic maps
+  const theory = document.getElementById("map-theory");
+  const test = document.getElementById("map-test");
+  if (theory && test) {
+    // The same map comes back in step 3, this time with the measured flux.
+    const copy = theory.querySelector("svg").cloneNode(true);
+    test.insertBefore(copy, test.querySelector(".map-note"));
+
+    const paths = [...theory.querySelectorAll("button")];
+    paths.forEach(button => button.addEventListener("click", () => {
+      press(paths, button);
+      theory.querySelectorAll("g[data-path]").forEach(g => {
+        g.classList.toggle("dim", button.dataset.path !== "all" && g.dataset.path !== button.dataset.path);
+      });
+    }));
+
+    // Glycolytic flux in µM/min and change in glutathione (Chatzinikolaou et al., 2025, results)
+    const states = {
+      rest: { flux: 21, gsh: "", text: "Control condition, at rest." },
+      exercise: { flux: 58, gsh: " −32%", text: "Right after arm exercise, control condition: glycolysis nearly triples (+174%) and glutathione is used up (−32%)." },
+      stress: { flux: 29, gsh: " −20%", text: "At rest, two days after eccentric exercise: glycolysis is already higher (+39%) and glutathione lower (−20%). With arm exercise on top, it can rise less: +67% instead of +174%." }
+    };
+    const meter = test.querySelector(".flux-meter");
+    const conditions = [...test.querySelectorAll("button")];
+    const show = button => {
+      const state = states[button.dataset.state];
+      press(conditions, button);
+      copy.querySelectorAll(".gly").forEach(line => { line.style.strokeWidth = `${4 * state.flux / 21}px`; });
+      copy.querySelector(".gsh").classList.toggle("low", !!state.gsh);
+      copy.querySelector(".gsh-label").textContent = "Glutathione" + state.gsh;
+      meter.querySelector("b").textContent = state.flux;
+      test.querySelector(".figure-readout").textContent = state.text;
+    };
+    conditions.forEach(button => button.addEventListener("click", () => show(button)));
+    show(conditions[0]);
+    meter.hidden = false;
+    theory.querySelector(".figure-buttons").hidden = false;
+    test.querySelector(".figure-buttons").hidden = false;
+  }
+
+  // 2. Two capillaries. Each erythrocyte arrives with four oxygen dots and drops some at the muscle.
+  // The difference between the lanes is deliberately larger than measured; the page says so.
+  const figure = document.querySelector(".capillary-figure");
+  if (!figure) return;
+  const svg = figure.querySelector("svg");
+  const inside = [[-9, -6], [9, -6], [-9, 6], [9, 6]];
+  const lanes = [
+    { y: 55, fibre: 96, stressed: false, release: [90, 200, 310] },
+    { y: 203, fibre: 244, stressed: true, release: [120, 290] }
+  ].map(lane => ({
+    ...lane,
+    cells: Array.from({ length: 5 }, (_, i) => ({
+      start: i * 108,
+      body: add(svg, "ellipse", { cy: lane.y, rx: 24, ry: 17, class: lane.stressed ? "cell stressed" : "cell" }),
+      oxygen: inside.map(() => add(svg, "circle", { r: 4.5, class: "o2" }))
+    }))
+  }));
+  let paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let travelled = 60;
+  let last = 0;
+
+  function draw() {
+    lanes.forEach(lane => lane.cells.forEach(cell => {
+      const x = (cell.start + travelled) % 540 - 40;
+      const given = lane.release.filter(at => x > at).length / 4;
+      cell.body.setAttribute("cx", x);
+      cell.body.setAttribute("fill", `rgb(${Math.round(232 - 130 * given)}, ${Math.round(56 - 46 * given)}, ${Math.round(76 - 46 * given)})`);
+      cell.oxygen.forEach((dot, k) => {
+        const [dx, dy] = inside[k];
+        const at = lane.release[k];
+        // Before its release point the dot rides inside the cell; after it, it drops into the muscle.
+        const t = at === undefined ? 0 : (x - at) / 70;
+        dot.style.display = t < 1 ? "" : "none";
+        dot.setAttribute("cx", t > 0 ? at + dx : x + dx);
+        dot.setAttribute("cy", t > 0 ? lane.y + dy + (lane.fibre + 6 - lane.y - dy) * t : lane.y + dy);
+      });
+    }));
+  }
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!paused) {
+      travelled += dt * 45;
+      draw();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  const pause = figure.querySelector(".pause");
+  const label = () => { pause.textContent = paused ? "Play" : "Pause"; };
+  pause.addEventListener("click", () => { paused = !paused; label(); });
+  label();
+  figure.querySelector(".figure-buttons").hidden = false;
+  draw();
+  requestAnimationFrame(frame);
+});
+</script>

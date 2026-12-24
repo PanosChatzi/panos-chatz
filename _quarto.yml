@@ -3,6 +3,7 @@ project:
   output-dir: _site
   render:
     - index.qmd
+    - research.qmd
     - publications.qmd
     - software.qmd
     - cv.qmd
@@ -16,6 +17,8 @@ website:
     right:
       - text: Home
         href: index.qmd
+      - text: Research
+        href: research.qmd
       - text: Publications
         href: publications.qmd
       - text: Software

@@ -32,6 +32,10 @@ about:
 
 I have a PhD in Exercise Physiology from Aristotle University of Thessaloniki and work as a Business Intelligence Analyst at Circana. In my PhD, I investigated the role of erythrocyte glycolytic and redox metabolism in muscle oxygenation and exercise performance, combining experimental and computational approaches. My data analytics and engineering projects are in my [portfolio](https://panoschatzi.github.io/Portfolio/).
 
+## Research story
+
+The erythrocyte is metabolically active, and it matters for exercise. [From question to experiment](research.qmd) follows that idea from the classic physiologists to our latest study, and to what is still open.
+
 ## Research interests
 
 - Computational exercise physiology

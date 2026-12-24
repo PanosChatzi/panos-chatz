@@ -4,35 +4,35 @@
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "Business Intelligence Analyst, Centre of Reporting Excellence, Circana, 03/2025 – present"
-  },
-  {
-    "objectID": "cv.html#experience",
-    "href": "cv.html#experience",
-    "title": "CV",
-    "section": "",
-    "text": "Business Intelligence Analyst, Centre of Reporting Excellence, Circana, 03/2025 – present"
+    "text": "Education Employment Research visits Awards Skills"
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "CV",
     "section": "Education",
-    "text": "Education\n\nPhD in Exercise Physiology, Aristotle University of Thessaloniki, 09/2020 – 07/2024\nMSc in Human Performance and Health, Aristotle University of Thessaloniki, 09/2017 – 10/2019\nBSc in Sport Science, National and Kapodistrian University of Athens, 09/2010 – 12/2017"
+    "text": "Education\n\n\n09/2020 – 07/2024\n\n\nPhD in Exercise Physiology\nAristotle University of Thessaloniki\n\n\n\n\n09/2017 – 10/2019\n\n\nMSc in Human Performance and Health\nAristotle University of Thessaloniki\n\n\n\n\n09/2010 – 12/2017\n\n\nBSc in Sport Science\nNational and Kapodistrian University of Athens"
+  },
+  {
+    "objectID": "cv.html#employment",
+    "href": "cv.html#employment",
+    "title": "CV",
+    "section": "Employment",
+    "text": "Employment\n\n\n03/2025 – present\n\n\nBusiness Intelligence Analyst\nCentre of Reporting Excellence, Circana"
   },
   {
     "objectID": "cv.html#research-visits",
     "href": "cv.html#research-visits",
     "title": "CV",
     "section": "Research visits",
-    "text": "Research visits\n\nEuropean University Cyprus, Nicosia, 05/2022 – 08/2022. Exercise performance assessments using isokinetic dynamometry and near-infrared spectroscopy.\nLoughborough University, Loughborough, 03/2022 – 04/2022. Greek-British Cooperation on Short-Term Scholarships.\nKU Leuven, Leuven, 01/2020 – 07/2020. Cardiopulmonary exercise testing in patients with cardiovascular diseases, and analysis of muscle oxygenation data.\nHumboldt University of Berlin, Berlin, 09/2019 – 12/2019. Ultrasound imaging during isokinetic dynamometry and treadmill tests, and gait kinematic analysis."
+    "text": "Research visits\n\n\n05/2022 – 08/2022\n\n\nEuropean University Cyprus, Nicosia\nExercise performance assessments using isokinetic dynamometry and near-infrared spectroscopy.\n\n\n\n\n03/2022 – 04/2022\n\n\nLoughborough University, Loughborough\nGreek-British Cooperation on Short-Term Scholarships.\n\n\n\n\n01/2020 – 07/2020\n\n\nKU Leuven, Leuven\nCardiopulmonary exercise testing in patients with cardiovascular diseases, and analysis of muscle oxygenation data.\n\n\n\n\n09/2019 – 12/2019\n\n\nHumboldt University of Berlin, Berlin\nUltrasound imaging during isokinetic dynamometry and treadmill tests, and gait kinematic analysis."
   },
   {
     "objectID": "cv.html#awards",
     "href": "cv.html#awards",
     "title": "CV",
     "section": "Awards",
-    "text": "Awards\n\nExcellence fellowship for PhD studies, Aristotle University of Thessaloniki, 2022\nExcellence award for academic performance, Aristotle University of Thessaloniki, 2019"
+    "text": "Awards\n\n\n2022\n\n\nExcellence fellowship for PhD studies\nAristotle University of Thessaloniki\n\n\n\n\n2019\n\n\nExcellence award for academic performance\nAristotle University of Thessaloniki"
   },
   {
     "objectID": "cv.html#skills",
@@ -91,6 +91,13 @@
     "text": "I have a PhD in Exercise Physiology from Aristotle University of Thessaloniki and work as a Business Intelligence Analyst at Circana. In my PhD, I investigated the role of erythrocyte glycolytic and redox metabolism in muscle oxygenation and exercise performance, combining experimental and computational approaches. My data analytics and engineering projects are in my portfolio."
   },
   {
+    "objectID": "index.html#research-story",
+    "href": "index.html#research-story",
+    "title": "Panagiotis N. Chatzinikolaou",
+    "section": "Research story",
+    "text": "Research story\nThe erythrocyte is metabolically active, and it matters for exercise. From question to experiment follows that idea from the classic physiologists to our latest study, and to what is still open."
+  },
+  {
     "objectID": "index.html#research-interests",
     "href": "index.html#research-interests",
     "title": "Panagiotis N. Chatzinikolaou",
@@ -105,24 +112,52 @@
     "text": "Featured papers\n\nErythrocyte glycolytic and redox metabolism affects muscle oxygenation and exercise performance. Sports Medicine, 2025.\nErythrocyte metabolism. Acta Physiologica, 2024.\nInter-individual variability in redox and performance responses after antioxidant supplementation. Acta Physiologica, 2023.\n\nAll publications"
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "From question to experiment",
+    "section": "",
+    "text": "The erythrocyte is metabolically active, and it matters for exercise."
+  },
+  {
+    "objectID": "research.html#more-than-an-oxygen-carrier",
+    "href": "research.html#more-than-an-oxygen-carrier",
+    "title": "From question to experiment",
+    "section": "1. More than an oxygen carrier?",
+    "text": "1. More than an oxygen carrier?\nA century ago, physiologists such as Bohr, Krogh and Haldane described how blood carries gases. The erythrocyte came to be seen mostly as a carrier: more cells and more haemoglobin, more oxygen. Yet it has a metabolism of its own, and that helps set how readily haemoglobin lets go of oxygen.\nOur question: does what happens inside the erythrocyte affect how much oxygen the muscle gets, and how well we exercise?\nIn a book chapter we took a first step. Oxygen transport was usually treated as if redox reactions had no part in it, and we argued that reactive species shape it at every stage from air to mitochondria.\n\n  Lungserythrocyte loads O₂\n  Erythrocytescarry it\n  Microcirculation\n  Muscleerythrocyte unloads O₂\n  Mitochondria\n\nThe path of oxygen from the air you breathe to where muscle uses it. The erythrocyte works at both ends: it loads oxygen at the start and unloads it near the end.\n\n\nDetails\n\nChatzinikolaou et al. (2022). Oxygen transport: A redox O2dyssey. In Oxidative Eustress in Exercise Physiology, CRC Press. Read the chapter\n\n\nTo borrow from Krogh: for a large number of problems there will be some cell of choice, on which they can be most conveniently studied. For ours, the model cell is the erythrocyte."
+  },
+  {
+    "objectID": "research.html#meet-the-model-cell",
+    "href": "research.html#meet-the-model-cell",
+    "title": "From question to experiment",
+    "section": "2. Meet the model cell",
+    "text": "2. Meet the model cell\nThe erythrocyte has no nucleus and no mitochondria, yet it runs a busy metabolism. We gathered the known pathways into one map.* Three of them are its foundations: glycolysis, the pentose phosphate pathway and redox metabolism. Press a button to follow one.\n\n  \n    Whole map\n    Glycolysis\n    Redox metabolism\n    Oxygen release\n  \n  \n    Simplified map *\n    \n      \n      +ATP+ATP\n    \n    \n      \n      Pentose phosphate\n      NADPH\n      Glutathione\n    \n    \n      \n      2,3-BPG\n      Haemoglobinreleases O₂\n    \n    \n      Glucose\n      G6P\n      1,3-BPG\n      3-PG\n      Lactate\n    \n  \n  * A simplified metabolic map. For the full pathways and details, see our review: Chatzinikolaou et al. (2024), Erythrocyte metabolism, Acta Physiologica.\n\n\n\nDetails\n\nThe full map in the review also covers oxygen metabolism, purine and nucleoside metabolism, membrane transport and several newer pathways. The erythrocyte senses oxygen levels and oxidative stress and adjusts its mechanics, metabolism and function.\n\nIf this metabolism controls oxygen delivery, disturbing it should show up in the muscle. Does it?"
+  },
+  {
+    "objectID": "research.html#putting-the-idea-to-the-test",
+    "href": "research.html#putting-the-idea-to-the-test",
+    "title": "From question to experiment",
+    "section": "3. Putting the idea to the test",
+    "text": "3. Putting the idea to the test\nThe problem: exercise that stresses the erythrocyte also tires and damages the muscle you want to measure. Our way around it was to use eccentric exercise as an experimental model: stress the legs, then test the arms.\n\nThe model\n\n  20 men · each did both conditions, in random order, at least 3 weeks apart\n  \n    Control\n    Day 0Legs restseated for about 15 min\n    →2 days\n    Day 2Arm testblood samples and muscle oxygenation\n  \n  \n    Eccentric exercise\n    Day 0Eccentric leg exercise5 × 15 maximal knee extensor contractions\n    →2 days\n    Day 2Arm testblood samples and muscle oxygenation\n  \n  Two days after the eccentric exercise, the erythrocytes showed oxidative stress: F2-isoprostanes +22%, protein carbonyls +28%, glutathione −20%. The arms had not been damaged, and erythrocytes reach them too.\n\n\n\nInside the erythrocyte\nPress a scenario. The line thickness follows the glycolytic flux: how fast the erythrocyte processes glucose.\n\n  \n    Rest\n    Acute exercise\n    Oxidative stress\n  \n  \n     µM/min glycolytic flux\n  \n  \n  * A simplified metabolic map. For the full pathways and details, see our review: Chatzinikolaou et al. (2024), Erythrocyte metabolism, Acta Physiologica.\n\n\n\nAt the muscle\n\n  \n    −7.4%\n    muscle oxygenation\n    The arm muscles took less oxygen from the blood when the erythrocytes were under oxidative stress.\n  \n  \n    −4%\n    arm VO₂peak\n    The arms reached a lower peak when their erythrocytes were under oxidative stress, although the arms themselves were never damaged.\n  \n\n\n\n  \n    Control\n    \n    \n    muscle receives more O₂\n    Oxidative stress\n    \n    \n    muscle receives less O₂\n  \n  Pause\n  An illustration of the idea, not a simulation. Each blue dot is oxygen, and the difference is drawn larger than measured. Not shown, and not measured in this study: oxidative stress may also change how erythrocytes flow through capillaries and how well they deform.\n\nSo erythrocyte metabolism responds to exercise, is disturbed by oxidative stress, and may partly influence muscle oxygenation and performance.\n\n\nDetails\n\nA randomized, double-blind, crossover study with three parts: in the body, outside the body and computational. At the critical point of exercise, glycolytic flux under oxidative stress reached 85% of the control value, which in our stoichiometric model means 14.9% less ATP, NADPH and 2,3-BPG. The protocol was preregistered.\nChatzinikolaou et al. (2025). Sports Medicine, 55(12), 3157–3181. Paper\n\nThat is one study, after one kind of stress. What is still missing?"
+  },
+  {
+    "objectID": "research.html#where-the-story-goes-next",
+    "href": "research.html#where-the-story-goes-next",
+    "title": "From question to experiment",
+    "section": "4. Where the story goes next",
+    "text": "4. Where the story goes next\n\n\nHow do the erythrocyte and the muscle affect each other?\nThe mechanism between them is not yet known.\n\n\nDoes the erythrocyte adapt to training?\nIf its metabolism and physiology change with chronic exercise, do those changes play a role in performance?"
+  },
+  {
     "objectID": "software.html",
     "href": "software.html",
     "title": "Scientific Software",
     "section": "",
-    "text": "Tools for modelling red blood cell oxygen transport and metabolism. Code and data for individual papers are linked from the Publications page."
+    "text": "Tools for modelling erythrocyte oxygen transport and metabolism. Code and data for individual papers are linked from the Publications page."
   },
   {
-    "objectID": "software.html#python-packages",
-    "href": "software.html#python-packages",
+    "objectID": "software.html#rbc-oxy",
+    "href": "software.html#rbc-oxy",
     "title": "Scientific Software",
-    "section": "Python packages",
-    "text": "Python packages\n\nrbc-oxy\nModels hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package below. It comes with an interactive Streamlit explorer and documentation.\npip install rbc-oxy\nGitHub · Web app · Documentation · PyPI · Paper\n\n\nrbc-metab (erythrocyte bioenergetics)\nMechanistic ODE models of human erythrocyte energy and redox metabolism, with pathway visualisation and an interactive Streamlit explorer. In development; the code is not public yet."
-  },
-  {
-    "objectID": "software.html#r-packages",
-    "href": "software.html#r-packages",
-    "title": "Scientific Software",
-    "section": "R packages",
-    "text": "R packages\n\nrbcOxy (erythrocyte oxygen metabolism)\nFunctions for hemoglobin oxygen saturation, blood oxygen capacity and capillary transit time, and for plotting oxygen dissociation curves. It accompanies our review Erythrocyte metabolism.\nremotes::install_github(\"PanosChatzi/erythrocyte-oxygen-metabolism\")\nGitHub · Paper"
+    "section": "rbc-oxy: model oxygen transport in Python",
+    "text": "rbc-oxy: model oxygen transport in Python\nModels hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package rbcOxy. It comes with an interactive Streamlit explorer and documentation.\npip install rbc-oxy\n\nTry the web app GitHub Documentation PyPI Paper"
   }
 ]

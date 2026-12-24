@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://panos-chatz.netlify.app/cv.html</loc>
-    <lastmod>2026-12-23T15:35:51.792Z</lastmod>
+    <lastmod>2026-12-24T18:03:18.508Z</lastmod>
   </url>
   <url>
     <loc>https://panos-chatz.netlify.app/publications.html</loc>
@@ -10,10 +10,14 @@
   </url>
   <url>
     <loc>https://panos-chatz.netlify.app/index.html</loc>
-    <lastmod>2026-12-23T16:24:50.556Z</lastmod>
+    <lastmod>2026-12-24T19:03:45.872Z</lastmod>
+  </url>
+  <url>
+    <loc>https://panos-chatz.netlify.app/research.html</loc>
+    <lastmod>2026-12-24T21:13:12.968Z</lastmod>
   </url>
   <url>
     <loc>https://panos-chatz.netlify.app/software.html</loc>
-    <lastmod>2026-12-23T16:19:21.866Z</lastmod>
+    <lastmod>2026-12-24T19:03:45.875Z</lastmod>
   </url>
 </urlset>

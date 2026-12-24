@@ -1,0 +1,203 @@
+---
+title: "From question to experiment"
+pagetitle: "Research"
+include-after-body: research-figures.html
+---
+
+::: {.lead}
+The erythrocyte is metabolically active, and it matters for exercise.
+:::
+
+::: {.principle}
+Ask a question worth answering, find where nature shows it best, then try hard to prove yourself wrong.
+
+[After August Krogh and Karl Popper]{.after}
+:::
+
+## 1. More than an oxygen carrier?
+
+A century ago, physiologists such as Bohr, Krogh and Haldane described how blood carries gases. The erythrocyte came to be seen mostly as a carrier: more cells and more haemoglobin, more oxygen. Yet it has a metabolism of its own, and that helps set how readily haemoglobin lets go of oxygen.
+
+**Our question: does what happens inside the erythrocyte affect how much oxygen the muscle gets, and how well we exercise?**
+
+In a book chapter we took a first step. Oxygen transport was usually treated as if redox reactions had no part in it, and we argued that reactive species shape it at every stage from air to mitochondria.
+
+```{=html}
+<ol class="o2-path" aria-label="The five stages of oxygen transport. The erythrocyte loads oxygen at the lungs, carries it, and unloads it at the muscle.">
+  <li class="ends">Lungs<small>erythrocyte loads O₂</small></li>
+  <li class="here">Erythrocytes<small>carry it</small></li>
+  <li>Microcirculation</li>
+  <li class="ends">Muscle<small>erythrocyte unloads O₂</small></li>
+  <li>Mitochondria</li>
+</ol>
+```
+
+[The path of oxygen from the air you breathe to where muscle uses it. The erythrocyte works at both ends: it loads oxygen at the start and unloads it near the end.]{.figure-caption}
+
+<details>
+<summary>Details</summary>
+
+Chatzinikolaou et al. (2022). Oxygen transport: A redox O2dyssey. In *Oxidative Eustress in Exercise Physiology*, CRC Press. [Read the chapter](https://doi.org/10.1201/9781003051619-4)
+
+</details>
+
+::: {.model-cell}
+To borrow from Krogh: for a large number of problems there will be some *cell* of choice, on which they can be most conveniently studied. For ours, the model cell is **the erythrocyte**.
+:::
+
+## 2. Meet the model cell
+
+The erythrocyte has no nucleus and no mitochondria, yet it runs a busy metabolism. We gathered the known pathways into one map.\* Three of them are its foundations: glycolysis, the pentose phosphate pathway and redox metabolism. Press a button to follow one.
+
+```{=html}
+<div class="flux-figure" id="map-theory">
+  <div class="figure-buttons" role="group" aria-label="Highlight a pathway" hidden>
+    <button type="button" data-path="all" aria-pressed="true">Whole map</button>
+    <button type="button" data-path="gly" aria-pressed="false">Glycolysis</button>
+    <button type="button" data-path="ppp" aria-pressed="false">Redox metabolism</button>
+    <button type="button" data-path="shunt" aria-pressed="false">Oxygen release</button>
+  </div>
+  <svg class="flux-map" viewBox="0 0 460 462" role="img" aria-label="Simplified map: glucose is broken down to lactate by glycolysis, which gives ATP. The pentose phosphate pathway gives NADPH, which keeps glutathione ready. A side branch makes 2,3-BPG, which helps haemoglobin release oxygen.">
+    <text class="note" x="345" y="34">Simplified map *</text>
+    <g data-path="gly">
+      <path class="flow gly" d="M105 46 V92"/><path class="flow gly" d="M105 132 V212"/><path class="flow gly" d="M105 252 V312"/><path class="flow gly" d="M105 352 V412"/>
+      <text class="note" x="48" y="288">+ATP</text><text class="note" x="48" y="388">+ATP</text>
+    </g>
+    <g data-path="ppp">
+      <path class="flow" d="M175 114 H236"/><path class="flow" d="M345 132 V158"/><path class="flow" d="M345 198 V224"/>
+      <rect x="240" y="96" width="210" height="36" rx="4"/><text x="345" y="120">Pentose phosphate</text>
+      <rect x="240" y="162" width="210" height="36" rx="4"/><text x="345" y="186">NADPH</text>
+      <rect class="gsh" x="240" y="228" width="210" height="36" rx="4"/><text class="gsh-label" x="345" y="252">Glutathione</text>
+    </g>
+    <g data-path="shunt">
+      <path class="flow" d="M175 244 L296 312"/><path class="flow" d="M240 334 H179"/><path class="flow dashed" d="M345 352 V396"/>
+      <rect x="240" y="316" width="210" height="36" rx="4"/><text x="345" y="340">2,3-BPG</text>
+      <rect x="240" y="400" width="210" height="52" rx="4"/><text x="345" y="421">Haemoglobin</text><text x="345" y="441">releases O₂</text>
+    </g>
+    <g data-path="gly">
+      <rect x="35" y="10" width="140" height="36" rx="4"/><text x="105" y="34">Glucose</text>
+      <rect x="35" y="96" width="140" height="36" rx="4"/><text x="105" y="120">G6P</text>
+      <rect x="35" y="216" width="140" height="36" rx="4"/><text x="105" y="240">1,3-BPG</text>
+      <rect x="35" y="316" width="140" height="36" rx="4"/><text x="105" y="340">3-PG</text>
+      <rect x="35" y="416" width="140" height="36" rx="4"/><text x="105" y="440">Lactate</text>
+    </g>
+  </svg>
+  <p class="map-note">* A simplified metabolic map. For the full pathways and details, see our review: Chatzinikolaou et al. (2024), <a href="https://doi.org/10.1111/apha.14081">Erythrocyte metabolism</a>, <em>Acta Physiologica</em>.</p>
+</div>
+```
+
+<details>
+<summary>Details</summary>
+
+The full map in the review also covers oxygen metabolism, purine and nucleoside metabolism, membrane transport and several newer pathways. The erythrocyte senses oxygen levels and oxidative stress and adjusts its mechanics, metabolism and function.
+
+</details>
+
+[If this metabolism controls oxygen delivery, disturbing it should show up in the muscle. Does it?]{.next}
+
+## 3. Putting the idea to the test
+
+The problem: exercise that stresses the erythrocyte also tires and damages the muscle you want to measure. Our way around it was to use **eccentric exercise as an experimental model**: stress the legs, then test the arms.
+
+### The model
+
+```{=html}
+<div class="design" role="group" aria-label="Study design">
+  <p class="design-top">20 men · each did both conditions, in random order, at least 3 weeks apart</p>
+  <div class="design-row">
+    <div class="design-name">Control</div>
+    <div class="design-box"><small>Day 0</small><b>Legs rest</b>seated for about 15 min</div>
+    <div class="design-arrow"><span>→</span><small>2 days</small></div>
+    <div class="design-box"><small>Day 2</small><b>Arm test</b>blood samples and muscle oxygenation</div>
+  </div>
+  <div class="design-row stressed">
+    <div class="design-name">Eccentric exercise</div>
+    <div class="design-box"><small>Day 0</small><b>Eccentric leg exercise</b>5 × 15 maximal knee extensor contractions</div>
+    <div class="design-arrow"><span>→</span><small>2 days</small></div>
+    <div class="design-box"><small>Day 2</small><b>Arm test</b>blood samples and muscle oxygenation</div>
+  </div>
+  <p class="design-result">Two days after the eccentric exercise, the erythrocytes showed oxidative stress: F2-isoprostanes +22%, protein carbonyls +28%, glutathione −20%. The arms had not been damaged, and erythrocytes reach them too.</p>
+</div>
+```
+
+### Inside the erythrocyte
+
+Press a scenario. The line thickness follows the glycolytic flux: how fast the erythrocyte processes glucose.
+
+```{=html}
+<div class="flux-figure" id="map-test">
+  <div class="figure-buttons" role="group" aria-label="Choose a scenario" hidden>
+    <button type="button" data-state="rest" aria-pressed="true">Rest</button>
+    <button type="button" data-state="exercise" aria-pressed="false">Acute exercise</button>
+    <button type="button" data-state="stress" aria-pressed="false">Oxidative stress</button>
+  </div>
+  <div class="flux-meter" hidden>
+    <p><b></b> µM/min glycolytic flux</p>
+  </div>
+  <p class="figure-readout" aria-live="polite"></p>
+  <p class="map-note">* A simplified metabolic map. For the full pathways and details, see our review: Chatzinikolaou et al. (2024), <a href="https://doi.org/10.1111/apha.14081">Erythrocyte metabolism</a>, <em>Acta Physiologica</em>.</p>
+</div>
+```
+
+### At the muscle
+
+```{=html}
+<div class="stats">
+  <div class="stat">
+    <b>−7.4%</b>
+    <span>muscle oxygenation</span>
+    <small>The arm muscles took less oxygen from the blood when the erythrocytes were under oxidative stress.</small>
+  </div>
+  <div class="stat">
+    <b>−4%</b>
+    <span>arm VO₂peak</span>
+    <small>The arms reached a lower peak when their erythrocytes were under oxidative stress, although the arms themselves were never damaged.</small>
+  </div>
+</div>
+
+<div class="capillary-figure">
+  <svg class="capillary" viewBox="0 0 460 284" role="img" aria-label="Erythrocytes carrying oxygen along two capillaries. In the control capillary each one hands most of its oxygen to the muscle. Under oxidative stress each one hands over less and leaves still carrying more.">
+    <text class="from-left lane" x="4" y="18">Control</text>
+    <rect class="vessel" x="0" y="28" width="460" height="54" rx="27"/>
+    <rect class="fibre" x="0" y="96" width="460" height="34" rx="8"/>
+    <text x="230" y="120">muscle receives more O₂</text>
+    <text class="from-left lane" x="4" y="166">Oxidative stress</text>
+    <rect class="vessel" x="0" y="176" width="460" height="54" rx="27"/>
+    <rect class="fibre" x="0" y="244" width="460" height="34" rx="8"/>
+    <text x="230" y="268">muscle receives less O₂</text>
+  </svg>
+  <div class="figure-buttons" hidden><button type="button" class="pause">Pause</button></div>
+  <p class="map-note">An illustration of the idea, not a simulation. Each blue dot is oxygen, and the difference is drawn larger than measured. Not shown, and not measured in this study: oxidative stress may also change how erythrocytes flow through capillaries and how well they deform.</p>
+</div>
+```
+
+So erythrocyte metabolism responds to exercise, is disturbed by oxidative stress, and may partly influence muscle oxygenation and performance.
+
+<details>
+<summary>Details</summary>
+
+A randomized, double-blind, crossover study with three parts: in the body, outside the body and computational. At the critical point of exercise, glycolytic flux under oxidative stress reached 85% of the control value, which in our stoichiometric model means 14.9% less ATP, NADPH and 2,3-BPG. The protocol was [preregistered](https://osf.io/ub6zs).
+
+Chatzinikolaou et al. (2025). *Sports Medicine*, 55(12), 3157–3181. [Paper](https://doi.org/10.1007/s40279-025-02279-2)
+
+</details>
+
+[That is one study, after one kind of stress. What is still missing?]{.next}
+
+## 4. Where the story goes next
+
+::: {.questions}
+
+::: {.question}
+**How do the erythrocyte and the muscle affect each other?**
+
+The mechanism between them is not yet known.
+:::
+
+::: {.question}
+**Does the erythrocyte adapt to training?**
+
+If its metabolism and physiology change with chronic exercise, do those changes play a role in performance?
+:::
+
+:::

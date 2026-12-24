@@ -310,6 +310,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./publications.html"> 
 <span class="menu-text">Publications</span></a>
   </li>  
@@ -336,7 +340,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -358,31 +362,33 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Tools for modelling red blood cell oxygen transport and metabolism. Code and data for individual papers are linked from the <a href="./publications.html">Publications</a> page.</p>
-<section id="python-packages" class="level2">
-<h2 class="anchored" data-anchor-id="python-packages">Python packages</h2>
-<section id="rbc-oxy" class="level3">
-<h3 class="anchored" data-anchor-id="rbc-oxy">rbc-oxy</h3>
-<p>Models hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package below. It comes with an interactive Streamlit explorer and documentation.</p>
+<p>Tools for modelling erythrocyte oxygen transport and metabolism. Code and data for individual papers are linked from the <a href="./publications.html">Publications</a> page.</p>
+<div class="software-band column-screen">
+<div class="band-inner">
+<section id="rbc-oxy" class="level2 band-main">
+<h2 class="anchored" data-anchor-id="rbc-oxy">rbc-oxy: model oxygen transport in Python</h2>
+<p>Models hemoglobin–oxygen dissociation, CO₂ transport, capillary offloading and VO₂max, validated against the R package rbcOxy. It comes with an interactive Streamlit explorer and documentation.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install rbc-oxy</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><a href="https://github.com/PanosChatzi/rbc-oxy">GitHub</a> · <a href="https://rbc-oxygen-metabolism.streamlit.app/">Web app</a> · <a href="https://panoschatzi.github.io/rbc-oxy/">Documentation</a> · <a href="https://pypi.org/project/rbc-oxy/">PyPI</a> · <a href="https://doi.org/10.1111/apha.14081">Paper</a></p>
+<div class="band-links">
+<p><a href="https://rbc-oxygen-metabolism.streamlit.app/" class="band-primary">Try the web app</a> <a href="https://github.com/PanosChatzi/rbc-oxy">GitHub</a> <a href="https://panoschatzi.github.io/rbc-oxy/">Documentation</a> <a href="https://pypi.org/project/rbc-oxy/">PyPI</a> <a href="https://doi.org/10.1111/apha.14081">Paper</a></p>
+</div>
 </section>
-<section id="rbc-metab-erythrocyte-bioenergetics" class="level3">
-<h3 class="anchored" data-anchor-id="rbc-metab-erythrocyte-bioenergetics">rbc-metab (erythrocyte bioenergetics)</h3>
-<p>Mechanistic ODE models of human erythrocyte energy and redox metabolism, with pathway visualisation and an interactive Streamlit explorer. In development; the code is not public yet.</p>
-</section>
-</section>
-<section id="r-packages" class="level2">
-<h2 class="anchored" data-anchor-id="r-packages">R packages</h2>
-<section id="rbcoxy-erythrocyte-oxygen-metabolism" class="level3">
-<h3 class="anchored" data-anchor-id="rbcoxy-erythrocyte-oxygen-metabolism">rbcOxy (erythrocyte oxygen metabolism)</h3>
-<p>Functions for hemoglobin oxygen saturation, blood oxygen capacity and capillary transit time, and for plotting oxygen dissociation curves. It accompanies our review <em>Erythrocyte metabolism</em>.</p>
+<div class="band-side">
+<section id="rbcoxy" class="level3">
+<h3 class="anchored" data-anchor-id="rbcoxy">rbcOxy</h3>
+<p>R package for hemoglobin oxygen saturation, blood oxygen capacity and capillary transit time, and for plotting oxygen dissociation curves. It accompanies our review <em>Erythrocyte metabolism</em>.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>remotes<span class="sc">::</span><span class="fu">install_github</span>(<span class="st">"PanosChatzi/erythrocyte-oxygen-metabolism"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><a href="https://github.com/PanosChatzi/erythrocyte-oxygen-metabolism">GitHub</a> · <a href="https://doi.org/10.1111/apha.14081">Paper</a></p>
+</section>
+<section id="rbc-metab" class="level3">
+<h3 class="anchored" data-anchor-id="rbc-metab">rbc-metab</h3>
+<p>Mechanistic ODE models of human erythrocyte energy and redox metabolism, with pathway visualisation and an interactive Streamlit explorer. In development; the code is not public yet.</p>
+</section>
+</div>
+</div>
+</div>
 
 
-</section>
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
